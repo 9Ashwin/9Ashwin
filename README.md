@@ -4,7 +4,7 @@ Hi — I build open-source AI agent systems and engineering tooling in Go and Ty
 
 ## ✨ Featured Project
 
-### [Vera](https://github.com/9Ashwin/vera) — 开源的 AI 智能客服与售后工作台框架
+### [Vera](https://github.com/9Ashwin/Vera) — 开源的 AI 智能客服与售后工作台框架
 
 An open-source AI customer support & after-sales workbench framework built with **Go 1.26**, **Microsoft Agent Framework for Go (MAF Go)**, **PostgreSQL 17 (ParadeDB BM25 + pgvector)**, **Redis 7**, and **React 19**.
 
@@ -13,7 +13,7 @@ An open-source AI customer support & after-sales workbench framework built with 
 - **人机协同与多渠道工作台**：访客端 H5 / 嵌入式挂件（`/widget.js`）+ 坐席工作台（会话接管、AI Copilot、SLA 工单、知识挖掘、企业级 4 级 RBAC 团队权限）。
 - **评测与可观测性**：内置 Eval Studio（91 题多语回归集 + A/B 对比 + 双层硬门禁）、流式 TTFT / SSE 并发压测与可选 OpenTelemetry / Langfuse 追踪。
 
-📖 文档站：[9ashwin.github.io/vera](https://9ashwin.github.io/vera/) · 📦 仓库：[github.com/9Ashwin/vera](https://github.com/9Ashwin/vera)
+📖 文档站：[9ashwin.github.io/Vera](https://9ashwin.github.io/Vera/) · 📦 仓库：[github.com/9Ashwin/Vera](https://github.com/9Ashwin/Vera)
 
 ## ⚙️ Tech stack
 
