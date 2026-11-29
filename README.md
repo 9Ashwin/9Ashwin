@@ -1,25 +1,28 @@
 你好，我是 **阿斯温月**（[9Ashwin](https://github.com/9Ashwin)）👋
 
-Hi — I build open-source AI agent systems and engineering tooling in Go and TypeScript, focusing on predictable tool execution, hybrid retrieval, and human-in-the-loop workflows.
+Hi — I build lightweight native desktop apps in **Rust** and open-source AI agent systems & engineering tooling in **Go** and **TypeScript**.
 
-## ✨ Featured Project
+## ✨ Featured Projects
 
-### [Vera](https://github.com/9Ashwin/Vera) — 开源的 AI 智能客服与售后工作台框架
+### [OpenClack](https://github.com/9Ashwin/OpenClack) — 轻量原生 macOS & Windows 键鼠同步桌面伙伴
+- 纯 Rust 全原生打造（**macOS Universal AppKit** · **Windows Win32 + Direct2D**，零 Electron / 零 WebView）。
+- 实时键鼠同步与机械轴体音效、写实猫咪与 [codex-pets.net](https://codex-pets.net/) V1/V2 全生态导入、16 方向转头看鼠标、拖动拎起与轻快换班动作，静置几乎零 CPU。
+- 📦 [下载 Release（macOS / Windows）](https://github.com/9Ashwin/OpenClack/releases) · [仓库](https://github.com/9Ashwin/OpenClack)
 
-An open-source AI customer support & after-sales workbench framework built with **Go 1.26**, **Microsoft Agent Framework for Go (MAF Go)**, **PostgreSQL 17 (ParadeDB BM25 + pgvector)**, **Redis 7**, and **React 19**.
+### [ViGo](https://github.com/9Ashwin/ViGo) — 按住 `V`，把常用软件放到手边
+- Rust + AppKit 原生 macOS 桌面效率轮盘，自动同步系统 Dock，支持手动增删、拖动排序与悬停多窗口速切。
+- 镂空轮盘 + 细织带跟随吸附与中心多帧小猫陪伴，只读窗口信息、无需屏幕录制权限。
+- 📦 [下载 macOS 安装盘](https://github.com/9Ashwin/ViGo/releases) · [仓库](https://github.com/9Ashwin/ViGo)
 
-- **双阶段混合 RAG 与知识库**：ParadeDB 中文 Jieba BM25 + `pgvector` 向量语义检索 + RRF 融合 + Cross-Encoder Reranker，支持多格式文档（含中文 PDF / DOCX / XLSX / CSV / Markdown）、结构化 FAQ、分块编辑与版本回滚。
-- **两级审批与双键幂等账本**：≤ ¥500 访客自确认、> ¥500 坐席审批；所有资金与退换货写操作走 PostgreSQL 双键幂等账本，上游超时标记 `uncertain` 严禁自动重试。
-- **人机协同与多渠道工作台**：访客端 H5 / 嵌入式挂件（`/widget.js`）+ 坐席工作台（会话接管、AI Copilot、SLA 工单、知识挖掘、企业级 4 级 RBAC 团队权限）。
-- **评测与可观测性**：内置 Eval Studio（91 题多语回归集 + A/B 对比 + 双层硬门禁）、流式 TTFT / SSE 并发压测与可选 OpenTelemetry / Langfuse 追踪。
+### [Vera](https://github.com/9Ashwin/Vera) — 开源 AI 智能客服与售后工作台框架
+- 基于 Go、PostgreSQL（ParadeDB BM25 + pgvector 混合 RAG）、Redis 与 React 构建，内置两级审批与双键幂等账本、人机协同坐席工作台与 Eval Studio 回归评测。
+- 📖 [文档站](https://9ashwin.github.io/Vera/) · [仓库](https://github.com/9Ashwin/Vera)
 
-📖 文档站：[9ashwin.github.io/Vera](https://9ashwin.github.io/Vera/) · 📦 仓库：[github.com/9Ashwin/Vera](https://github.com/9Ashwin/Vera)
+## ⚙️ Tech Stack
 
-## ⚙️ Tech stack
+[![Tech stack](https://skillicons.dev/icons?i=rust,go,ts,react,postgres,redis,python)](https://skillicons.dev)
 
-[![Tech stack](https://skillicons.dev/icons?i=go,ts,react,postgres,redis,python)](https://skillicons.dev)
-
-Go · TypeScript · React · PostgreSQL · Redis · Python
+Rust · Go · TypeScript · React · PostgreSQL · Redis · Python
 
 ## 📫 Contact
 
