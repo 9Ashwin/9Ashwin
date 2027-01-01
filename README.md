@@ -16,14 +16,6 @@
 
 ---
 
-## About
-
-- 专注 **AI Agent**：运行时、工具链、以及围绕 agent 的本地软件
-- 偏好小而完整的系统：一个二进制跑起来，不依赖云服务也能用，数据留在本机
-- Go / Rust / TypeScript 都在写，看重工程质量与长期可维护
-
----
-
 ## Tech Stack
 
 <p>
@@ -38,5 +30,5 @@
 
 ## Connect
 
-- **X:** [@NarcissusWWWWWW](https://x.com/NarcissusWWWWWW) — 日常分享本地工具、AI Agent 与工程实践
+- **X:** [@NarcissusWWWWWW](https://x.com/NarcissusWWWWWW) — 日常分享 AI Agent 与工程实践
 - **GitHub:** [github.com/9Ashwin](https://github.com/9Ashwin) — 欢迎 Issue、PR 或交流想法
