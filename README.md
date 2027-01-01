@@ -4,7 +4,7 @@
 
 **Building AI agents and the tools around them — Go · Rust · TypeScript.**
 
-<sub>在做 AI Agent 相关的东西：agent 运行时、工具链，和让 agent 好用的本地软件。</sub>
+<sub>专注 AI Agent。</sub>
 
 <p>
   <a href="https://github.com/9Ashwin"><img src="https://img.shields.io/badge/GitHub-9Ashwin-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
