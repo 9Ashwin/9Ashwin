@@ -2,9 +2,9 @@
 
 # 你好，我是 **阿斯温月** · [9Ashwin](https://github.com/9Ashwin) 👋
 
-**Local-first desktop apps, AI agent tools & open-source systems in Go, Rust, and TypeScript.**
+**Building AI agents and the tools around them — Go · Rust · TypeScript.**
 
-<sub>做克制、好用、数据留在本地的开源工具与智能体系统。</sub>
+<sub>在做 AI Agent 相关的东西：agent 运行时、工具链，和让 agent 好用的本地软件。</sub>
 
 <p>
   <a href="https://github.com/9Ashwin"><img src="https://img.shields.io/badge/GitHub-9Ashwin-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -18,8 +18,8 @@
 
 ## About
 
-- 做**本地优先**的桌面应用与 AI Agent 工具：原生性能、零后端、凭据只留在本机
-- 偏好小而完整的系统：一个二进制跑起来，不依赖云服务也能用
+- 专注 **AI Agent**：运行时、工具链、以及围绕 agent 的本地软件
+- 偏好小而完整的系统：一个二进制跑起来，不依赖云服务也能用，数据留在本机
 - Go / Rust / TypeScript 都在写，看重工程质量与长期可维护
 
 ---
